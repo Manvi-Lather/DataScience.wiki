@@ -1,5 +1,5 @@
 
-# _**# Difference between .perdict and .prdict_proba**_
+# _**# Difference between .predict and .predict_proba**_
 
 In binary classification, the main goal is to predict whether something belongs to one group or another. Think about predicting whether a student will pass an exam or not.
 
