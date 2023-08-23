@@ -1,10 +1,13 @@
+
+# _**# Difference between .perdict and .prdict_proba**_
+
 In binary classification, the main goal is to predict whether something belongs to one group or another. Think about predicting whether a student will pass an exam or not.
 
-# Y_pred = model.predict(X_test_data):
+## # Y_pred = model.predict(X_test_data):
 
 When we use this, we ask the model to give us a straight answer. It tells us if the student will pass (yes) or fail (no) based on what it knows. It's like a teacher saying, "Yes, the student will pass" or "No, the student won't pass." This gives us a simple answer without explaining how sure the teacher is.
 
-# Y_pred = model.predict_proba(X_test_data)[:,1]:
+## # Y_pred = model.predict_proba(X_test_data)[:,1]:
 
 When we use this, we're asking the model for a bit more information. It's like asking the teacher not only if the student will pass but also how confident they are about that answer. The model tells us the chance the student will pass (between 0% and 100%). If it says 80%, it means it's quite sure the student will pass. If it says 20%, it's not so sure.
 
