@@ -1,5 +1,5 @@
 
-# _**# Difference between .predict and .predict_proba**_
+# _**# When to use .predict and .predict_proba to predict the accuracy of a classification model**_
 
 In binary classification, the main goal is to predict whether something belongs to one group or another. Think about predicting whether a student will pass an exam or not.
 
