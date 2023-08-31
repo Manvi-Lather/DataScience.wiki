@@ -19,18 +19,18 @@ You work for a substantial technology company with 1,000 employees in the buildi
 
 You start by conducting a survey on the first day where you measure the weights of 50 randomly selected individuals without replacement. These weights form your initial dataset. 
 
-**--50 samples (without replacement) **
+* 50 samples (without replacement) 
 
 However, instead of performing this survey repeatedly, you decide to leverage these 50 data points to generate multiple bootstrapped samples.
 
 Each "bag" of bootstrapped samples consists of 50 randomly chosen weights from your initial dataset, and these samples are drawn **with replacement**. This means that some weights might be selected multiple times in a single bag, while others might not be selected at all. For each of these bootstrapped bags, you calculate the mean weight of the individuals.
 
-**bag1 (50 samples with replacement) **
-**bag2 (50 samples with-replacement)**
-**bag3 (50 samples with replacement)**
-**.**
-**.**
-**bag100**
+* bag1 (50 samples with replacement) 
+* bag2 (50 samples with replacement)
+* bag3 (50 samples with replacement)
+* .
+* .
+* bag100 (50 samples with replacement)
 
 
 
@@ -39,12 +39,12 @@ After performing this procedure 100 times, you end up with 100 different estimat
 
 
 
-**bag1 (50 samples with-replacement)--> Avg1**
-**bag2 (50 samples with-replacement)--> Avg2**
-**.**
-**.**
-**.**
-**bag100 (50 samples with-replacement)--> Avg100**
+* bag1 (50 samples with-replacement)--> Avg1
+* bag2 (50 samples with-replacement)--> Avg2
+* .
+* .
+* .
+* bag100 (50 samples with-replacement)--> Avg100
 
 
 
