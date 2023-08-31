@@ -1,12 +1,12 @@
 
 let's first adapt the concepts of "with replacement" and "without replacement" using the analogy of the weight of people in an office.
 
-With Replacement:
+# With Replacement:
 Imagine you're trying to understand the average weight of people in your large office. If you were to gather data with replacement, you would select an individual, measure their weight, and then return them to the office before the next measurement. This method ensures that every time you choose someone, you have an equal chance of selecting any person in the office, regardless of their weight or who you've chosen before. It's possible to measure the weight of the same person multiple times in a sequence.
 
 For example, if you measured the weight of an employee on the first attempt, you would put them back in the office before the second measurement. This means that the same person could be chosen again for subsequent measurements since each measurement is independent of the previous ones.
 
-Without Replacement:
+# Without Replacement:
 On the other hand, if you're measuring weights without replacement, you would select an individual, measure their weight, and not return them to the office. This choice affects the probabilities of your next selections because the pool of available people decreases with each measurement.
 
 Suppose you measured the weight of an employee on the first attempt without replacement. Without returning them to the office, the total number of people available for measurement reduces by one. This reduction in options influences the probability distribution for your subsequent measurements, as the composition of the office population has changed.
@@ -19,18 +19,18 @@ You work for a substantial technology company with 1,000 employees in the buildi
 
 You start by conducting a survey on the first day where you measure the weights of 50 randomly selected individuals without replacement. These weights form your initial dataset. 
 
---50 samples (without replacement) 
+**--50 samples (without replacement) **
 
 However, instead of performing this survey repeatedly, you decide to leverage these 50 data points to generate multiple bootstrapped samples.
 
 Each "bag" of bootstrapped samples consists of 50 randomly chosen weights from your initial dataset, and these samples are drawn **with replacement**. This means that some weights might be selected multiple times in a single bag, while others might not be selected at all. For each of these bootstrapped bags, you calculate the mean weight of the individuals.
 
-bag1 (50 samples with replacement) 
-bag2 (50 samples with-replacement)
-bag3 (50 samples with replacement)
-.
-.
-bag100
+**bag1 (50 samples with replacement) **
+**bag2 (50 samples with-replacement)**
+**bag3 (50 samples with replacement)**
+**.**
+**.**
+**bag100**
 
 
 
@@ -39,12 +39,12 @@ After performing this procedure 100 times, you end up with 100 different estimat
 
 
 
-bag1 (50 samples with-replacement)--> Avg1
-bag2 (50 samples with-replacement)--> Avg2
-.
-.
-.
-bag100 (50 samples with-replacement)--> Avg100
+**bag1 (50 samples with-replacement)--> Avg1**
+**bag2 (50 samples with-replacement)--> Avg2**
+**.**
+**.**
+**.**
+**bag100 (50 samples with-replacement)--> Avg100**
 
 
 
