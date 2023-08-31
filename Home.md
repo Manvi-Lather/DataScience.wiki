@@ -19,4 +19,4 @@ So, in simple words, using "Predict" gives us a clear answer like "Yes" or "No."
 
 To conclude, it's often handy to use predict_proba when you want to make decisions based on a threshold you choose yourself, especially in scenarios where false positives or false negatives have different consequences.
 
-
+-- i have to attach python notebook to this 
